@@ -1,0 +1,473 @@
+{
+  "total_pages": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "text": "   Invoice\n\n\n   From:                        Invoice Number     INV-3337\n   DEMO - Sliced Invoices       Order Number       12345\n   Suite 5A-1204                Invoice Date       January 25, 2016\n   123 Somewhere Street         Due Date           January 31, 2016\n   Your City AZ 12345\n   admin@slicedinvoices.com     Total Due          $93.50\n\n\n\n   To:\n   Test Business\n   123 Somewhere St   Paid\n   Melbourne, VIC 3000\n   test@test.com\n\n\n\nHrs/Qty     Service              Rate/Price    Adjust    Sub Total\n\n 1.00       Web Design               $85.00     0.00%       $85.00\n            This is a sample description...\n\n\n                                Sub Total     $85.00\n                                      Tax          $8.50\n                                    Total     $93.50\n\n\n\n   ANZ Bank\n   ACC # 1234 1234\n   BSB # 4321 432\n\n\n\n\n\n\n\n\n\n\n   Payment is due within 30 days from date of invoice. Late payment is subject to fees of 5% per month.\n   Thanks for choosing DEMO - Sliced Invoices | admin@slicedinvoices.com\n   Page 1/1",
+      "text_items": [
+        {
+          "text": "Invoice",
+          "x": 479.98096,
+          "y": 54.58661,
+          "width": 72.77954,
+          "height": 21.119995,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "From:",
+          "x": 42.519997,
+          "y": 124.45203,
+          "width": 24.930405,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Invoice Number",
+          "x": 348.41,
+          "y": 118.823,
+          "width": 61.617584,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "INV-3337",
+          "x": 451.93497,
+          "y": 118.823,
+          "width": 37.171234,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "DEMO - Sliced Invoices",
+          "x": 42.519997,
+          "y": 136.90002,
+          "width": 92.91039,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Order Number",
+          "x": 348.41,
+          "y": 134.633,
+          "width": 56.231995,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "12345",
+          "x": 451.93497,
+          "y": 134.633,
+          "width": 24.46399,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Suite 5A-1204",
+          "x": 42.519997,
+          "y": 149.47198,
+          "width": 55.76561,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Invoice Date",
+          "x": 348.41,
+          "y": 150.443,
+          "width": 48.9104,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "January 25, 2016",
+          "x": 451.93497,
+          "y": 150.443,
+          "width": 67.99759,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "123 Somewhere Street",
+          "x": 42.519997,
+          "y": 162.04303,
+          "width": 89.99758,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Due Date",
+          "x": 348.41,
+          "y": 166.25299,
+          "width": 37.171204,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "January 31, 2016",
+          "x": 451.93497,
+          "y": 166.25299,
+          "width": 67.99759,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Your City AZ 12345",
+          "x": 42.519997,
+          "y": 174.61401,
+          "width": 76.788795,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "admin@slicedinvoices.com",
+          "x": 42.519997,
+          "y": 187.18604,
+          "width": 106.24239,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Total Due",
+          "x": 348.41,
+          "y": 182.18604,
+          "width": 40.092804,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "$93.50",
+          "x": 451.93497,
+          "y": 182.14203,
+          "width": 26.91043,
+          "height": 8.843994,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "To:",
+          "x": 42.519997,
+          "y": 234.24896,
+          "width": 13.684002,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Test Business",
+          "x": 42.519997,
+          "y": 246.69708,
+          "width": 55.264,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "123 Somewhere St",
+          "x": 42.519997,
+          "y": 259.26904,
+          "width": 74.8352,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Paid",
+          "x": 171.0375,
+          "y": 266.20685,
+          "width": 263.8431,
+          "height": 263.84308,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Melbourne, VIC 3000",
+          "x": 42.519997,
+          "y": 271.84003,
+          "width": 83.15119,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "test@test.com",
+          "x": 42.519997,
+          "y": 284.412,
+          "width": 56.372795,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Hrs/Qty",
+          "x": 52.862,
+          "y": 332.85,
+          "width": 31.785599,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Service",
+          "x": 102.49,
+          "y": 332.85,
+          "width": 31.310387,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Rate/Price",
+          "x": 346.874,
+          "y": 332.85,
+          "width": 43.040802,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Adjust",
+          "x": 439.765,
+          "y": 332.85,
+          "width": 27.3768,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Sub Total",
+          "x": 504.418,
+          "y": 332.85,
+          "width": 40.092804,
+          "height": 8.799988,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "1.00",
+          "x": 60.191998,
+          "y": 357.039,
+          "width": 17.124805,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Web Design",
+          "x": 102.49,
+          "y": 352.287,
+          "width": 47.924797,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "$85.00",
+          "x": 363.004,
+          "y": 356.995,
+          "width": 26.9104,
+          "height": 8.843994,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "0.00%",
+          "x": 442.194,
+          "y": 357.039,
+          "width": 24.947998,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "$85.00",
+          "x": 517.5999,
+          "y": 356.995,
+          "width": 26.9104,
+          "height": 8.843994,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "This is a sample description...",
+          "x": 102.49,
+          "y": 362.68564,
+          "width": 104.31429,
+          "height": 7.919983,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Sub Total",
+          "x": 397.303,
+          "y": 393.351,
+          "width": 37.664032,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "$85.00",
+          "x": 517.5999,
+          "y": 393.307,
+          "width": 26.9104,
+          "height": 8.843994,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Tax",
+          "x": 420.298,
+          "y": 409.161,
+          "width": 14.669586,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "$8.50",
+          "x": 522.4929,
+          "y": 409.117,
+          "width": 22.01764,
+          "height": 8.843994,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Total",
+          "x": 413.944,
+          "y": 425.09406,
+          "width": 21.023193,
+          "height": 8.800018,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "$93.50",
+          "x": 517.5999,
+          "y": 425.05002,
+          "width": 26.9104,
+          "height": 8.844055,
+          "font_name": "Helvetica-Bold",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "ANZ Bank",
+          "x": 42.519997,
+          "y": 471.89102,
+          "width": 40.1016,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "ACC # 1234 1234",
+          "x": 42.519997,
+          "y": 484.463,
+          "width": 69.951195,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "BSB # 4321 432",
+          "x": 42.519997,
+          "y": 497.03406,
+          "width": 64.090385,
+          "height": 8.800018,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Payment is due within 30 days from date of invoice. Late payment is subject to fees of 5% per month.",
+          "x": 42.519997,
+          "y": 773.7816,
+          "width": 393.74713,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Thanks for choosing DEMO - Sliced Invoices | admin@slicedinvoices.com",
+          "x": 42.519997,
+          "y": 786.35364,
+          "width": 288.01443,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Page 1/1",
+          "x": 42.519997,
+          "y": 798.9246,
+          "width": 35.226402,
+          "height": 8.799988,
+          "font_name": "Helvetica",
+          "font_size": 1.0,
+          "confidence": 1.0
+        }
+      ]
+    }
+  ]
+}

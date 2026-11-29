@@ -1,0 +1,38 @@
+{
+    "invoice_number": "INV-3337",
+    "order_number": "12345",
+    "invoice_date": "January 25, 2016",
+    "due_date": "January 31, 2016",
+    "supplier": {
+        "name": "DEMO - Sliced Invoices",
+        "email": "admin@slicedinvoices.com",
+        "address": "Suite 5A-1204, 123 Somewhere Street, Your City AZ 12345"
+    },
+    "customer": {
+        "name": "Test Business",
+        "email": "test@test.com",
+        "address": "123 Somewhere St, Melbourne, VIC 3000"
+    },
+    "line_items": [
+        {
+            "item_name": "Web Design",
+            "description": "This is a sample description...",
+            "quantity": 1.0,
+            "unit_price": 85.0,
+            "discount": 0.0,
+            "subtotal": 85.0
+        }
+    ],
+    "subtotal": 85.0,
+    "tax": 8.5,
+    "total": 93.5,
+    "total_due": 93.5,
+    "currency_symbol": "$",
+    "currency_code": null,
+    "payment_status": "unknown",
+    "payment_terms": "30 days from date of invoice",
+    "warnings": [
+        "Payment status is conflicting: document contains a 'Paid' stamp but also lists a 'Total Due' amount.",
+        "Invoice date and due date are inconsistent with the stated payment terms of 30 days."
+    ]
+}

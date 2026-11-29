@@ -1,0 +1,52 @@
+{
+    "invoice_number": "INV-3337",
+    "validation_status": "REVIEW_REQUIRED",
+    "review_required": true,
+    "total_checks": 7,
+    "passed_checks": 4,
+    "failed_checks": 3,
+    "checks": [
+        {
+            "check": "Invoice number",
+            "passed": true,
+            "message": "Invoice number is present."
+        },
+        {
+            "check": "Payment status",
+            "passed": false,
+            "message": "Payment status is ambiguous or conflicting."
+        },
+        {
+            "check": "Currency identification",
+            "passed": false,
+            "message": "Currency code is not confirmed."
+        },
+        {
+            "check": "Date sequence",
+            "passed": true,
+            "message": "Due date is not earlier than invoice date."
+        },
+        {
+            "check": "Payment terms vs due date",
+            "passed": false,
+            "message": "Printed due date does not match the stated payment terms."
+        },
+        {
+            "check": "Line-item subtotal",
+            "passed": true,
+            "message": "Line-item subtotals match invoice subtotal."
+        },
+        {
+            "check": "Invoice total",
+            "passed": true,
+            "message": "Subtotal plus tax matches invoice total."
+        }
+    ],
+    "issues": [
+        "Payment status requires human confirmation.",
+        "Currency code is unknown. Human confirmation required.",
+        "Due date mismatch: payment terms suggest 2016-02-24, but document shows 2016-01-31.",
+        "AI extraction warning: Payment status is conflicting: document contains a 'Paid' stamp but also lists a 'Total Due' amount.",
+        "AI extraction warning: Invoice date and due date are inconsistent with the stated payment terms of 30 days."
+    ]
+}

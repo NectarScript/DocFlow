@@ -1,0 +1,10 @@
+{
+    "invoice_number": "INV-3337",
+    "status": "REVIEW_REQUIRED",
+    "issues": [
+        "Payment status requires human confirmation.",
+        "Currency code is unknown. Human confirmation required.",
+        "Due date mismatch: payment terms suggest 2016-02-24, but document shows 2016-01-31."
+    ],
+    "issue_count": 3
+}
